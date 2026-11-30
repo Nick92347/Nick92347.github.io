@@ -12,7 +12,7 @@ body{
     font-family: "Atkinson Hyperlegible",Arial;
 }
 #disclaimer{
-    background-color:hotpink;
+    background-color:Gainsboro;
 }
 .submenu {
     display: none;
@@ -21,4 +21,30 @@ body{
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
+}
+nav {
+    background-color: #000080;
+    width: 100%;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+nav ul li a {
+    display: block;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    color: #ADFF2F;
+    font-weight: 500;
+}
+nav ul li a:hover 
+nav ul li a:focus {
+    background-color: #f0f0f0;
+    color: #000;
+    border-radius: 4px;
 }
