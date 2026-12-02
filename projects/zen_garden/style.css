@@ -83,4 +83,49 @@ img {
     margin-left: auto;
     margin-right: auto;
 }
-
+#disclaimer {
+    position: fixed;
+    z-index: 1000;
+    bottom: 20px;
+    border: 2px solid #DC143C;
+    background-color: #FFFAFA;
+    padding: 15px;
+    border-radius: 8px;
+}
+#close-disclaimer:checked + #disclaimer {
+    display: none;
+}
+.close-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #333;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+}
+.close-btn:hover {
+    background-color: #555;
+}
+#news {
+    display: grid;
+    box-sizing: border-box;
+    margin: o;
+    padding: 0;
+}
+#news img {
+    display: block;
+    width: 100%;
+}
+#news article {
+    border: 1px solid black;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.card-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1 rem;
+    padding: 2rem;
+}
