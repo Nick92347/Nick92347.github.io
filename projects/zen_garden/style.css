@@ -126,6 +126,6 @@ img {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
-    gap: 1 px;
+    gap: 0rem;
     padding: 2rem;
 }
