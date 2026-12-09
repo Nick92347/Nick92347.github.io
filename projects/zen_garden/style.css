@@ -215,3 +215,25 @@ img {
 #events .more-link {
   margin-bottom: 0;
 }
+#legal {
+  background-color: #000080;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+#social img {
+  width: 24px;
+  height: auto;
+}
+#district-contact {
+  display: flex;          
+  align-items: center;    
+  gap: 16px;              
+}
+.aps-logo {
+  width: 40px;            
+  height: auto;           
+  display: block;         
+}
+
